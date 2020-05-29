@@ -1,4 +1,4 @@
-#Code Review Request that was addressed
+# Code Review Request that was addressed
 
 ## Update readme for Mac Users
 One of the most common request we received was to update our Read me to include instructions for how to run the system on Mac. Unfortunately, none of us are developing from a Mac Machine so we had not thought of this being an issue. Also, none of us are proficient enough in docker enough to set up containers to run an apache server quickly and with only a week left and other bugs to fix our solution was to run a Virtual Machine of a Mac and see if we could get it working with the same Softwares we used on Windows. This proved to be possible with the only major difference being lack of good online tutorials to reference in our documentation and different file paths. fortunately, I noticed no bugs we were not already aware of developing on the Mac Systems.
